@@ -1,0 +1,68 @@
+{
+  "questions": [
+    {
+      "question": "hi",
+      "answer": "welcome!How can i help you?"
+    },
+    {
+      "question": "Hong Kong",
+      "answer": "Victoria Peak,Tsim Sha Tsui Promenade,Hong Kong Disneyland,Temple Street Night Market,Big Buddha and Po Lin Monastery"
+    },
+    {
+      "question": "Thailand",
+      "answer": "Grand Palace,Wat Arun(Temple of Dawn),Chatuchak Weekend Market,Wat pho,Khao San Road"
+    },
+    {
+      "question": "Brazil",
+      "answer": "Christ the Redeemer,Sugarloaf Mountain,Copacabana Beach,Ipanema Beach,Maracana Stadium"
+    },
+    {
+      "question": "Dubai",
+      "answer": "Burj Khalifa,Dubai Mall,Palm Jumeriah,Dubai Creek,Dubai Museum"
+    },
+    {
+      "question": "Italy",
+      "answer": "Colosseum,Vatican City,Patheon,"
+    },
+    {
+      "question": "Australia",
+      "answer": "Sydney Opera House,Sydney Harbour Bridge,Taronga Zoo,The Rocks "
+    }
+  ],
+  "places_to_visit": {
+    "cities": {
+      "Paris": [
+        "Eiffel Tower",
+        "Louvre Museum",
+        "Notre-Dame Cathedral"
+      ],
+      "New York": [
+        "Statue of Liberty",
+        "Central Park",
+        "Times Square"
+      ],
+      "Tokyo": [
+        "Tokyo Tower",
+        "Shinjuku Gyoen",
+        "Sensoji Temple"
+      ]
+    },
+    "countries": {
+      "France": [
+        "Eiffel Tower in Paris",
+        "Mont Saint-Michel",
+        "Palace of Versailles"
+      ],
+      "USA": [
+        "Grand Canyon",
+        "Yellowstone National Park",
+        "Statue of Liberty"
+      ],
+      "Japan": [
+        "Mount Fuji",
+        "Fushimi Inari Shrine",
+        "Arashiyama Bamboo Grove"
+      ]
+    }
+  }
+}
